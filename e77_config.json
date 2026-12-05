@@ -1,0 +1,5 @@
+{
+  "require_activation": false,
+  "activation_url": "https://YOUR-DOMAIN.example/api/activate",
+  "remote_config_url": "https://raw.githubusercontent.com/abdoking20017-afk/E77/main/e77_remote_config.json"
+}
